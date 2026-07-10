@@ -1,0 +1,7 @@
+project_id = "sharehope"
+[functions.stripe-webhook]
+verify_jwt = false
+[functions.create-payment]
+verify_jwt = true
+[functions.generate-receipt]
+verify_jwt = true
